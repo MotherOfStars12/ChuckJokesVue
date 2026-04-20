@@ -1,0 +1,54 @@
+/* Configuraciones básicas */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f7f6;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+}
+
+#app {
+    width: 100%;
+    max-width: 600px;
+}
+
+header h1 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    border-bottom: 3px solid #42b983; /* El color verde característico de Vue */
+    padding-bottom: 10px;
+}
+
+/* Estilo de la lista */
+.joke-list {
+    list-style: none;
+    padding: 0;
+}
+
+/* Estilo de cada tarjeta de chiste */
+.joke-card {
+    background: white;
+    margin-bottom: 15px;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: transform 0.2s ease;
+    border-left: 5px solid #42b983;
+}
+
+/* Efecto al pasar el mouse */
+.joke-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+.joke-card p {
+    margin: 0;
+    color: #34495e;
+    font-size: 1.1rem;
+    line-height: 1.5;
+}
